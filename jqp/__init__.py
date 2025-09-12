@@ -16,8 +16,6 @@ def _exit(error, return_code, message):
 
 def run(in_io, out_io, cmd):
     for i, line in enumerate(in_io):
-        if line.strip() == '':
-            continue
 
         line_no = i + 1
         try:
